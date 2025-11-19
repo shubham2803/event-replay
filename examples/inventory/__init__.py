@@ -1,0 +1,1 @@
+"""Inventory & Order domain example."""
